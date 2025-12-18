@@ -1,0 +1,6 @@
+venv_sso/
+__pycache__/
+*.pyc
+.env
+.streamlit/
+.DS_Store
